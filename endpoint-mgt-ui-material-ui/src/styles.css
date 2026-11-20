@@ -1,0 +1,30 @@
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+body {
+  font-family: Poppins, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+a {
+  color: #4288ba;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #4288ba;
+  outline-offset: 3px;
+}
+.leaflet-container {
+  font-family: Poppins, sans-serif;
+  z-index: 0;
+}
+pre {
+  font-family: monospace;
+}
+iframe {
+  background: white;
+}

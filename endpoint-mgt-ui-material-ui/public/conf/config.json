@@ -1,0 +1,72 @@
+{
+  "defaultAppTitle": "Entgra",
+  "appName": "endpoint-mgt",
+  "publisherAppName": "app-publisher",
+  "theme": {
+    "primaryColor": "#4288BA"
+  },
+  "documents": {},
+  "serverVersion": "",
+  "currentYear": "2026",
+  "serverConfig": {
+    "invoker": {
+      "uri": "/entgra-ui-request-handler/invoke",
+      "deviceMgt": "/device-mgt/v1.0",
+      "realtimeNotificationMgt": "/realtime-notification-mgt/v1.0",
+      "store": "/application-mgt-store/v1.0"
+    },
+    "loginUri": "/entgra-ui-request-handler/login",
+    "logoutUri": "/entgra-ui-request-handler/logout",
+    "ssoLoginUri": "/entgra-ui-request-handler/ssoLogin",
+    "ssoLogoutUri": "/entgra-ui-request-handler/ssoLogout",
+    "userUri": "/entgra-ui-request-handler/user",
+    "scopeUri": "/entgra-ui-request-handler/login-user/scopes",
+    "grafanaUri": "/entgra-ui-request-handler/grafana",
+    "hubspotUri": "/entgra-ui-request-handler/hubspot",
+    "platform": "endpoint-mgt",
+    "appUiConfigUri": "/api/device-mgt-config/v1.0/configurations/ui-config",
+    "birtReportHost": ""
+  },
+  "analyticEnabledDomains": [],
+  "grafanaConfig": {},
+  "hideUnAuthFunctionScope": "dm:hide:unauthorized:functions",
+  "deviceTypes": [
+    "ANDROID",
+    "iOS",
+    "WINDOWS"
+  ],
+  "operationStatus": {
+    "PENDING": "PENDING",
+    "ERROR": "ERROR",
+    "IN_PROGRESS": "IN_PROGRESS",
+    "NOTNOW": "NOTNOW",
+    "COMPLETED": "COMPLETED",
+    "REPEATED": "REPEATED",
+    "REQUIRED_CONFIRMATION": "REQUIRED_CONFIRMATION",
+    "CONFIRMED": "CONFIRMED"
+  },
+  "refreshSingleDeviceView": true,
+  "singleDeviceViewRefreshInterval": 65000,
+  "isEnableMDMReportView": false,
+  "excludedBillingTenants": [],
+  "geoMap": {
+    "url": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "\u00a9 OpenStreetMap contributors",
+    "defaultZoomLevel": 16,
+    "timeout": 30,
+    "geofences": {
+      "defaultZoomLevel": 15,
+      "defaultCenter": [
+        6.9271,
+        79.8612
+      ]
+    },
+    "deviceLocation": {
+      "defaultZoomLevel": 8,
+      "defaultCenter": [
+        6.9271,
+        79.8612
+      ]
+    }
+  }
+}
