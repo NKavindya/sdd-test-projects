@@ -13,9 +13,22 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open the printed localhost URL with `/endpoint-mgt/`. The development launcher starts Vite in a child Node process so `NODE_EXTRA_CA_CERTS` is available when Node initializes TLS trust. Certificate verification remains enabled. `.env.local` is ignored. Use an already authenticated browser session on the backend's localhost hostname; do not copy session cookies or tokens into configuration. If necessary, sign in through the browser.
+Open **`http://127.0.0.1:<port>/endpoint-mgt/`**, using the exact port Vite prints. The current verified URL is **`http://127.0.0.1:5173/endpoint-mgt/`**. If that port is occupied Vite selects another one; use its printed **127.0.0.1** URL. Do not substitute `localhost` or port 9443 when showing this application.
 
-The selected backend is `https://localhost:9443`. The running review server uses port **5174** because another service occupies 5173. Start it explicitly with `npm run dev -- --port 5174` to use that port again.
+**Origin warning: `https://localhost:9443/endpoint-mgt/*` is the existing packaged Ant Design UI. `http://127.0.0.1:<vite-port>/endpoint-mgt/*` is this Material UI rebuild.** The backend HTTPS origin is only a proxy target. `http://localhost:9443` sends plaintext HTTP to Tomcat's TLS connector and produces HTTP 400, “This combination of host and port requires TLS.” It is not a Vite document error.
+
+The launcher binds to `127.0.0.1` and loads `.env.local` before starting the Vite Node process, so `NODE_EXTRA_CA_CERTS` is available at TLS initialization. Certificate verification remains enabled (`secure: true`). `.env.local` is ignored. Set the trusted PEM path there or in the launching process environment; never commit credentials, tokens or private keys.
+
+### Sign in on the Vite origin
+
+1. Keep `UEM_ORIGIN=https://localhost:9443` and the trusted `NODE_EXTRA_CA_CERTS` in the environment. Keep `VITE_DEV_FORM_LOGIN=true` for the local HTTP demo (the development default).
+2. Open **`http://127.0.0.1:<vite-port>/endpoint-mgt/login`**. Enter your existing UEM credentials directly in this MUI form, not in chat or a repository file. A session in the legacy `https://localhost:9443` UI is independent; its cookies do **not** authenticate the `127.0.0.1` app.
+3. The form POSTs username/password to **the same Vite origin**, `/entgra-ui-request-handler/login`. Vite forwards that request over verified HTTPS to UEM. The handler establishes the server session; the dev proxy makes its response cookies host-only for `127.0.0.1`, preserves their values, paths and HttpOnly attributes, and uses SameSite=Lax. For the HTTP loopback demo only, ordinary cookies' Secure attribute is removed; HTTPS-only `__Host-` / `__Secure-` cookies are left intact. This adapter lives in the Vite configuration, not in the production SPA.
+4. On success the MUI app navigates to a safe `/endpoint-mgt/` route **on the same Vite origin**. Its `/user`, scopes, invoker and SSE requests carry that origin's handler cookie through the proxy. No token or cookie is copied into app configuration or browser storage. A 401 returns to the local MUI login form.
+
+Local form mode prevents the backend's `isSsoEnable` flag from automatically launching the pack's SSO callback during this demo; it does not bypass authentication or backend authorization. Production builds ignore this development override and retain tenant SSO behavior. Only disable local form mode after a separate SSO client/callback has been configured for the Vite origin; the pack's callback is not the MUI SPA.
+
+Only `/entgra-ui-request-handler` and `/api` (with path boundaries) proxy to UEM. `/endpoint-mgt`, its login route, configuration asset and Vite modules are served by Vite; the SPA shell is never proxied to the pack.
 
 The host's Node 20 is too old for the specified Vite toolchain. A local Node 24 development dependency is pinned in the lockfile; npm scripts resolve it from `node_modules/.bin`. For installation, use a current npm and Node supported by Vite if the host cannot bootstrap this local runtime.
 

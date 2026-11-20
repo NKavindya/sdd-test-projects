@@ -42,3 +42,16 @@ The Definition of Done is **not yet fully satisfied**.
 ## Subsequent session check
 
 After the successful live checks above, a fresh navigation reached the backend SSO callback with HTTP 500. Final re-verification is pending the user signing in again. No callback URL, authorization code or session state was saved in this record. The earlier successful checks remain historical evidence, not a claim that the current session is valid.
+
+## Correct-origin verification and local auth correction — 2026-11-20
+
+This check opened only `http://127.0.0.1:5173/endpoint-mgt/`. The existing packaged UI at port 9443 was not opened, inspected or captured. The document returned HTTP 200 with `Content-Type: text/html`. Browser DOM evidence:
+
+- `meta[name="eem-application"]` = `material-ui-rebuild`.
+- Module scripts: `/endpoint-mgt/@vite/client`, `/endpoint-mgt/src/index.tsx`.
+- Rendered Material UI class elements: 21; `ant-` class elements: 0.
+- With no Vite-origin session, the browser remained at `http://127.0.0.1:5173/endpoint-mgt/login?...` and displayed the MUI username/password form, rather than navigating to backend SSO.
+
+Screenshot: `artifacts/mui-loopback-login.png`. Credentials were not entered; successful form authentication still requires the user to sign in directly at this Vite origin. Previous authenticated checks under the `localhost` development hostname are not evidence of a `127.0.0.1` session.
+
+The earlier recommendation to sign in to the packaged UI to authenticate this loopback rebuild was incorrect and is superseded by the README's Vite-origin form-login steps. Upstream TLS validation remains enabled; the dev-only proxy cookie adaptation supports the required HTTP loopback demo.

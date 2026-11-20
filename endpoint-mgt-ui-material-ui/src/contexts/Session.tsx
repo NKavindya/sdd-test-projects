@@ -49,6 +49,10 @@ interface Session {
   login: (username: string, password: string) => Promise<void>;
   logout: () => Promise<void>;
 }
+// Local HTTP development uses its own handler-backed form session. Production
+// continues to honor the tenant's SSO configuration without this override.
+const localFormLogin =
+  import.meta.env.DEV && import.meta.env.VITE_DEV_FORM_LOGIN !== "false";
 const Context = createContext<Session | null>(null);
 export const useSession = () => {
   const value = useContext(Context);
@@ -73,16 +77,16 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     let config: Config;
     let ui: RecordData = {};
     const expired = () => {
-      if (redirecting) return;
+      if (!active || redirecting) return;
       redirecting = true;
       if (
         location.pathname === "/endpoint-mgt/login" &&
-        ui.isSsoEnable !== true
+        (localFormLogin || ui.isSsoEnable !== true)
       )
         return;
       setState(null);
       const redirect = safeRedirect(location.pathname + location.search);
-      if (ui.isSsoEnable === true)
+      if (!localFormLogin && ui.isSsoEnable === true)
         location.assign(config.serverConfig.ssoLoginUri);
       else if (location.pathname !== "/endpoint-mgt/login")
         location.assign(
@@ -132,7 +136,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
           expired();
           return;
         }
-        if (!username && ui.isSsoEnable === true) {
+        if (!username && !localFormLogin && ui.isSsoEnable === true) {
           expired();
           return;
         }
@@ -176,7 +180,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
                 state.config.serverConfig.logoutUri,
               );
               setState(null);
-              if (state.ui.isSsoEnable === true)
+              if (!localFormLogin && state.ui.isSsoEnable === true)
                 await state.api.handler(
                   "POST",
                   state.config.serverConfig.ssoLogoutUri,
