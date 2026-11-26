@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "flows": [
+    "corrective choice retained after Back",
+    "users and device groups on duplicate",
+    "Windows keyword add and remove",
+    "schema ON/OFF and required validation",
+    "conditional fields",
+    "all scalar and structured widgets",
+    "autofill and remote options",
+    "upload sibling filename",
+    "application picker",
+    "full screen Escape",
+    "create typed normalized payload",
+    "corrective policy assignment",
+    "role validation",
+    "edit merge and deactivate followup",
+    "duplicate create",
+    "read-only profile and assignment detail",
+    "active publish guard and unpublish",
+    "minimal priority delta",
+    "ADMX required TEXT",
+    "missing scope states"
+  ],
+  "requests": 111
+}

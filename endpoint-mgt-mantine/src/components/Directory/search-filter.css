@@ -1,0 +1,56 @@
+.list-search-panel {
+  background: #fafafa;
+  border-radius: 8px;
+}
+.entgra-filter-row {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+}
+.entgra-filter-main {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 91.666667%;
+  gap: 3px;
+}
+.entgra-filter-clear {
+  width: 8.333333%;
+  display: flex;
+  justify-content: flex-end;
+}
+.entgra-filter-tile {
+  border-radius: 10px;
+  padding: 3px;
+  margin: 0 0 3px 3px;
+  transition: box-shadow 150ms;
+}
+.entgra-filter-tile:hover {
+  box-shadow: 0 4px 12px #0002;
+}
+.entgra-filter-action {
+  width: 40px;
+  height: 40px;
+  margin-left: 5px;
+}
+.entgra-filter-dashed {
+  border-style: dashed;
+}
+.entgra-bulk-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-bottom: 10px;
+}
+.entgra-bulk-selection {
+  margin-left: 10px;
+  margin-right: 9px;
+}
+.entgra-bulk-bar > .entgra-bulk-action,
+.entgra-bulk-bar .entgra-bulk-action {
+  width: 40px;
+  height: 40px;
+  margin: 4px;
+  border-radius: 50%;
+}

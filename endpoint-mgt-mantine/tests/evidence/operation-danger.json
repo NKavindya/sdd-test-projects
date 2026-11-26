@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checks": [
+    "no send before popover confirmation",
+    "exact typed phrase",
+    "explicit device target"
+  ],
+  "errors": []
+}

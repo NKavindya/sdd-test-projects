@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "requests": 77,
+  "errors": [],
+  "flows": [
+    "certificate unknown/empty/populated and query add",
+    "any-file PEM upload stripped payload and busy controls",
+    "metadata/scope actions matrix, details and three confirmation messages",
+    "certificate filter and load-error blank content",
+    "inbox string read-state, fixed pagination and selection retention",
+    "mark selected and row read/unread with identical success copy",
+    "partial invalid-ID 200 treated as success",
+    "typed selected deletion and unfiltered archive/delete all from Unread",
+    "live badge, connect toast, publish prompt without automatic refresh",
+    "malformed SSE, explicit refresh, zero badge and session-expiry redirect",
+    "permission gates and missing metadata access"
+  ]
+}

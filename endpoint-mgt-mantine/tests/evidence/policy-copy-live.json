@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "steps": [
+    "Select a Platform",
+    "Configure profile",
+    "Select policy type",
+    "Assign to groups",
+    "Publish to devices"
+  ],
+  "platformCards": 3,
+  "windowsGuidance": true,
+  "policyListDescription": true,
+  "mutations": 0,
+  "errors": []
+}

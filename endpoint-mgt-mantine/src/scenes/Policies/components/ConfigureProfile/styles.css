@@ -1,0 +1,56 @@
+.profile-navigation {
+  overflow: visible;
+}
+
+.profile-navigation [role="tab"] {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  flex-shrink: 0;
+}
+
+.profile-fullscreen,
+.profile-fullscreen .profile-stack,
+.profile-fullscreen .profile-sections,
+.profile-fullscreen .profile-kinds {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.profile-fullscreen .profile-stack,
+.profile-fullscreen .profile-body,
+.profile-fullscreen .profile-sections,
+.profile-fullscreen .profile-kinds,
+.profile-fullscreen .profile-kind-panel {
+  flex: 1;
+  min-height: 0;
+}
+
+.profile-fullscreen .profile-sections,
+.profile-fullscreen .profile-tabs,
+.profile-fullscreen .profile-grid {
+  height: 100%;
+}
+
+.profile-fullscreen .profile-nav-column,
+.profile-fullscreen .profile-content-column {
+  height: 100%;
+  min-height: 0;
+}
+
+.profile-fullscreen .profile-navigation,
+.profile-fullscreen .profile-content {
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+@media (max-width: 61.99em) {
+  .profile-fullscreen .profile-nav-column {
+    height: 35%;
+  }
+
+  .profile-fullscreen .profile-content-column {
+    height: 65%;
+  }
+}

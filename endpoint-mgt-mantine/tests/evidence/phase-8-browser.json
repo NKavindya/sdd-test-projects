@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "requests": 34,
+  "errors": [],
+  "gaps": [
+    "GAP-16",
+    "GAP-27"
+  ]
+}

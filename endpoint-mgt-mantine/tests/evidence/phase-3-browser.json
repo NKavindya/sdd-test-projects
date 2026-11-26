@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "flows": [
+    "remote username search query",
+    "username search 403 permission state",
+    "required guide branch and escaped transcript",
+    "logged-in provisioning lock",
+    "token validation and seconds DTO",
+    "manual tenant autofill",
+    "Windows subtype and three steps",
+    "ABM required fields and removable rule",
+    "ABM add/edit no auto refresh",
+    "ABM user assignment and sync refresh",
+    "permission and option hides"
+  ],
+  "requests": 49
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "populated table",
+    "bulk gating",
+    "disenroll confirmations",
+    "page-local selection",
+    "filter page reset",
+    "advanced Cancel discards",
+    "one advanced POST",
+    "All/Custom restrictions",
+    "group hierarchy and assignment payload",
+    "error preserves previous rows",
+    "initial empty",
+    "403 permission"
+  ],
+  "pageErrors": []
+}

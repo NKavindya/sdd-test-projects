@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "requests": 133,
+  "errors": [],
+  "flows": [
+    "grid and hierarchy caps, hidden reserved groups and child filtering",
+    "hierarchy navigation",
+    "group update trim and sharing wrapper",
+    "direct assigned policies empty state",
+    "scoped group devices add/remove identifier arrays",
+    "API-backed group platform eligibility with feature scopes",
+    "four-step nested creation and duplicate recovery",
+    "single-group rich editor save and label-only level control",
+    "default-group restrictions",
+    "OR page gates and ungated single-group route"
+  ]
+}

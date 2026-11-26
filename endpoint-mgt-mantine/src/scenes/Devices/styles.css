@@ -1,0 +1,8 @@
+.devices-content {
+  min-height: 65vh;
+}
+@media (max-width: 800px) {
+  .devices-content {
+    padding: 12px;
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "name": "bulk-layout-devices-1440",
+      "selectLeft": 335,
+      "headerLeft": 335,
+      "rowLefts": [
+        335,
+        335,
+        335,
+        335,
+        335,
+        335,
+        335
+      ],
+      "firstActionGap": 13,
+      "tableGap": 14,
+      "marginBottom": "10px"
+    },
+    {
+      "name": "bulk-layout-devices-1854",
+      "selectLeft": 335,
+      "headerLeft": 335,
+      "rowLefts": [
+        335,
+        335,
+        335,
+        335,
+        335,
+        335,
+        335
+      ],
+      "firstActionGap": 13,
+      "tableGap": 14,
+      "marginBottom": "10px"
+    },
+    {
+      "name": "bulk-layout-group-modal",
+      "selectLeft": 227.59375,
+      "headerLeft": 227.59375,
+      "rowLefts": [
+        227.59375
+      ],
+      "firstActionGap": 13,
+      "tableGap": 14,
+      "marginBottom": "10px"
+    }
+  ],
+  "mutations": 0
+}

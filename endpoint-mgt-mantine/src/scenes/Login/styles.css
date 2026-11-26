@@ -1,0 +1,5 @@
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(140deg, #edf3f7, #dfeaf2);
+  padding: 32px 0;
+}

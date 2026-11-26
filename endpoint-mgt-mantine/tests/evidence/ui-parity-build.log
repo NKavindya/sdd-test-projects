@@ -1,0 +1,124 @@
+
+> endpoint-mgt-mantine@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 8187 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                               1.40 kB │ gzip:   0.45 kB
+dist/public/conf/config.json                                  4.32 kB │ gzip:   1.24 kB
+dist/assets/poppins-latin-ext-500-normal-CK-6C4Hw.woff2       5.48 kB
+dist/assets/spritesheet-DpIxuf5L.svg                          5.55 kB │ gzip:   1.67 kB
+dist/assets/poppins-latin-ext-400-normal-by3JarPu.woff2       5.64 kB
+dist/assets/poppins-latin-ext-500-normal-CgAe2rWW.woff        7.37 kB
+dist/assets/poppins-latin-ext-400-normal-DaBSavcJ.woff        7.46 kB
+dist/assets/poppins-latin-500-normal-C8OXljZJ.woff2           7.75 kB
+dist/assets/poppins-latin-400-normal-cpxAROuN.woff2           7.88 kB
+dist/assets/poppins-latin-500-normal-DGXqpDMm.woff           10.37 kB
+dist/assets/poppins-latin-400-normal-BOb3E3N0.woff           10.53 kB
+dist/assets/poppins-devanagari-500-normal-BIdkeU1p.woff2     39.08 kB
+dist/assets/poppins-devanagari-400-normal-CJDn6rn8.woff2     39.66 kB
+dist/assets/poppins-devanagari-500-normal-DMPDjHtT.woff      52.42 kB
+dist/assets/poppins-devanagari-400-normal-CqVvlrh5.woff      52.98 kB
+dist/assets/Devices-CTdn4OmH.css                              0.09 kB │ gzip:   0.10 kB
+dist/assets/Login-DwnetaY1.css                                0.10 kB │ gzip:   0.11 kB
+dist/assets/index-Br70z6q7.css                                0.18 kB │ gzip:   0.12 kB
+dist/assets/search-filter-b1xTCtkm.css                        0.74 kB │ gzip:   0.34 kB
+dist/assets/index-rQWGjzHV.css                                4.94 kB │ gzip:   1.38 kB
+dist/assets/GeoFences-CLtC8uUH.css                           12.59 kB │ gzip:   6.71 kB
+dist/assets/leaflet-CIGW-MKW.css                             15.61 kB │ gzip:   6.46 kB
+dist/assets/mantine-dates-Ca6enB0a.css                       31.04 kB │ gzip:   4.26 kB
+dist/assets/mantine-BPKsU8Qd.css                            260.85 kB │ gzip:  38.11 kB
+dist/assets/format-DS5P3HZy.js                                0.08 kB │ gzip:   0.10 kB
+dist/assets/IconCheck-675ULNu8.js                             0.14 kB │ gzip:   0.15 kB
+dist/assets/IconChevronDown-TrwdlwCj.js                       0.15 kB │ gzip:   0.15 kB
+dist/assets/IconX-4g6Yx-OW.js                                 0.17 kB │ gzip:   0.15 kB
+dist/assets/IconClearAll-BaXGBikq.js                          0.21 kB │ gzip:   0.17 kB
+dist/assets/IconCircleCheck-CY3uAlzc.js                       0.21 kB │ gzip:   0.18 kB
+dist/assets/IconPencil-DKsPV6kI.js                            0.23 kB │ gzip:   0.19 kB
+dist/assets/IconRefresh-CQUnqW-h.js                           0.24 kB │ gzip:   0.19 kB
+dist/assets/IconUpload-ig8gE6Qc.js                            0.25 kB │ gzip:   0.19 kB
+dist/assets/IconDownload-DmliXdQW.js                          0.26 kB │ gzip:   0.19 kB
+dist/assets/IconEye-D33o5AJP.js                               0.27 kB │ gzip:   0.22 kB
+dist/assets/IconHelpCircle-B01kD-9B.js                        0.30 kB │ gzip:   0.22 kB
+dist/assets/IconEdit-CSZFT8c1.js                              0.32 kB │ gzip:   0.23 kB
+dist/assets/IconLink-D-NwLwOB.js                              0.32 kB │ gzip:   0.24 kB
+dist/assets/IconTrash-e4nmcGOa.js                             0.35 kB │ gzip:   0.22 kB
+dist/assets/EmptyRecords-BWra7qTM.js                          0.37 kB │ gzip:   0.28 kB
+dist/assets/search-filter-BTfCZnNG.js                         0.43 kB │ gzip:   0.26 kB
+dist/assets/useAsyncResource-Ds2sohwn.js                      0.46 kB │ gzip:   0.31 kB
+dist/assets/IconGripVertical-CR1hhIn8.js                      0.49 kB │ gzip:   0.20 kB
+dist/assets/metadata-Co1GYKEd.js                              0.55 kB │ gzip:   0.35 kB
+dist/assets/dates-Y3UsOjoy.js                                 0.57 kB │ gzip:   0.40 kB
+dist/assets/AssignmentsSummary-azZ-cVlf.js                    0.57 kB │ gzip:   0.36 kB
+dist/assets/types-6wMjnV0G.js                                 0.57 kB │ gzip:   0.36 kB
+dist/assets/Pager-Csn9KGw2.js                                 0.65 kB │ gzip:   0.43 kB
+dist/assets/index-DhRbNuOq.js                                 0.70 kB │ gzip:   0.43 kB
+dist/assets/IconUnderline-D3C5m_DJ.js                         0.75 kB │ gzip:   0.34 kB
+dist/assets/ConfirmAction-qgHN0AMc.js                         0.81 kB │ gzip:   0.48 kB
+dist/assets/hierarchy-DFTKAuZf.js                             0.86 kB │ gzip:   0.47 kB
+dist/assets/tenantConfiguration-DyI2YBCp.js                   0.86 kB │ gzip:   0.43 kB
+dist/assets/index-CY-j5LCC.js                                 0.96 kB │ gzip:   0.55 kB
+dist/assets/GroupTree-DmoONDds.js                             1.04 kB │ gzip:   0.63 kB
+dist/assets/VirusHistory-OV7VFYw_.js                          1.11 kB │ gzip:   0.61 kB
+dist/assets/Dashboard-Cc94QeMj.js                             1.13 kB │ gzip:   0.57 kB
+dist/assets/enrollment-DUZ2KwD6.js                            1.15 kB │ gzip:   0.59 kB
+dist/assets/PolicyConfirm-DiiWv7Qw.js                         1.23 kB │ gzip:   0.68 kB
+dist/assets/IconBrandWindows-C93hNCmY.js                      1.24 kB │ gzip:   0.55 kB
+dist/assets/users-ByR6KI9m.js                                 1.28 kB │ gzip:   0.57 kB
+dist/assets/index-aPESZLJb.js                                 1.30 kB │ gzip:   0.56 kB
+dist/assets/DynamicReport-C6vn1ucl.js                         1.36 kB │ gzip:   0.73 kB
+dist/assets/groups-DBo3SAGq.js                                1.41 kB │ gzip:   0.63 kB
+dist/assets/types-C51_XbIn.js                                 1.45 kB │ gzip:   0.79 kB
+dist/assets/Login-C_ngSQmE.js                                 2.14 kB │ gzip:   1.06 kB
+dist/assets/ScopedDevices-BMN6DXim.js                         2.43 kB │ gzip:   1.13 kB
+dist/assets/Groups-BsCfs8gn.js                                2.55 kB │ gzip:   1.25 kB
+dist/assets/index-CdsVMtuY.js                                 2.77 kB │ gzip:   1.43 kB
+dist/assets/PolicyDetail-aKVC07Nw.js                          2.95 kB │ gzip:   1.34 kB
+dist/assets/LocationHistory-huVC8z_J.js                       3.05 kB │ gzip:   1.44 kB
+dist/assets/Reports-CHKPVpBm.js                               3.28 kB │ gzip:   1.39 kB
+dist/assets/CriterionFilter-CpluWf6b.js                       3.42 kB │ gzip:   1.42 kB
+dist/assets/Billing-Cue5Ih7k.js                               3.61 kB │ gzip:   1.67 kB
+dist/assets/PolicyPriority-DT4TjZiz.js                        3.94 kB │ gzip:   1.79 kB
+dist/assets/DeviceLocations-K-C_LDRB.js                       3.98 kB │ gzip:   1.90 kB
+dist/assets/RangeControls-CXIvJzVp.js                         4.07 kB │ gzip:   1.80 kB
+dist/assets/index-CMGuADC8.js                                 4.17 kB │ gzip:   1.79 kB
+dist/assets/AddGroup-CHAU0KrT.js                              5.61 kB │ gzip:   2.30 kB
+dist/assets/Policies-1siR-i1l.js                              6.56 kB │ gzip:   2.63 kB
+dist/assets/Tags-BHF_jf01.js                                  7.82 kB │ gzip:   3.21 kB
+dist/assets/Certificates-ibA2PX5v.js                          8.04 kB │ gzip:   3.12 kB
+dist/assets/policies-CX8T2CNp.js                              8.05 kB │ gzip:   3.14 kB
+dist/assets/SingleGroup-Buqege6m.js                           8.29 kB │ gzip:   3.21 kB
+dist/assets/Abm-1T75EXv6.js                                   8.90 kB │ gzip:   3.48 kB
+dist/assets/Notifications-BI311QeV.js                         8.91 kB │ gzip:   3.37 kB
+dist/assets/index-DBXq7T5T.js                                 9.79 kB │ gzip:   3.88 kB
+dist/assets/Analytics-CR8eLB6D.js                            10.01 kB │ gzip:   3.48 kB
+dist/assets/PolicyWizard-BfRnvMjE.js                         10.08 kB │ gzip:   3.97 kB
+dist/assets/Devices-DYfH5mG3.js                              10.74 kB │ gzip:   3.98 kB
+dist/assets/Roles-DPCbz_9v.js                                11.65 kB │ gzip:   4.53 kB
+dist/assets/HierarchyBrowser-zrLZCcBj.js                     12.81 kB │ gzip:   4.46 kB
+dist/assets/index-BgJoO2JI.js                                14.15 kB │ gzip:   5.05 kB
+dist/assets/Users-pPS9Y8w4.js                                15.24 kB │ gzip:   5.23 kB
+dist/assets/Enroll-bwDTfSPA.js                               20.51 kB │ gzip:   6.72 kB
+dist/assets/index-B2WW61ng.js                                26.21 kB │ gzip:   9.03 kB
+dist/assets/SingleDevice-BRMZYJJa.js                         39.00 kB │ gzip:  11.79 kB
+dist/assets/i18n-BoHb80mC.js                                 47.80 kB │ gzip:  15.61 kB
+dist/assets/GeoFences-Cpqt2Xdf.js                            79.70 kB │ gzip:  19.29 kB
+dist/assets/mantine-dates-Z65oyT55.js                        84.99 kB │ gzip:  24.82 kB
+dist/assets/index-Cr8uRklM.js                               104.64 kB │ gzip:  37.21 kB
+dist/assets/leaflet-nOJTqdUC.js                             149.50 kB │ gzip:  43.29 kB
+dist/assets/PlatformConfiguration-CR-koYxz.js               152.46 kB │ gzip:  40.57 kB
+dist/assets/react-DEozFCvN.js                               308.17 kB │ gzip:  99.61 kB
+dist/assets/mantine-aV7Yuh9k.js                             462.59 kB │ gzip: 140.67 kB
+dist/assets/locale-enUS-BdBw4KGi.js                       3,624.92 kB │ gzip: 745.21 kB
+dist/assets/locale-esES-Da1eMWxV.js                       4,256.15 kB │ gzip: 806.61 kB
+dist/assets/locale-frFR-CdrH7cb9.js                       4,423.86 kB │ gzip: 837.04 kB
+dist/assets/locale-jaJP-CpxsJ2Mo.js                       4,914.07 kB │ gzip: 834.70 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 11.24s

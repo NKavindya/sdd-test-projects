@@ -1,0 +1,12 @@
+{
+  "createItems": [
+    "User",
+    "Role",
+    "Tag",
+    "Group",
+    "Policy",
+    "Geo Fence",
+    "Certificate",
+    "ABM Profile"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checks": [
+    "default info route",
+    "header and reported fields",
+    "tags modal",
+    "raw details",
+    "status mutation",
+    "single operation status DTO",
+    "compliance card",
+    "BYOD app gates",
+    "accounts",
+    "remote handshake and outbound controls",
+    "file-system hides operations",
+    "rename file outbound payload",
+    "history map and playback controls",
+    "Windows agent gate",
+    "hide-scope tab pruning"
+  ],
+  "pageErrors": []
+}

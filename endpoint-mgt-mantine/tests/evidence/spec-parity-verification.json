@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-26",
+  "unitTests": 93,
+  "unitFiles": 12,
+  "browserSuites": 23,
+  "additionalBrowserSuite": "specResilience",
+  "live": {
+    "bootstrap": "passed",
+    "routeAndCreateChecks": 35,
+    "policySchema": "200 / General Policies rendered",
+    "notificationCatalogue": "200 / operationCode rows",
+    "groupEligibility": "200 / documented flags",
+    "fenceList": "200 / documented envelope",
+    "fenceOverlay": "geometry drawn"
+  },
+  "mutationsPerformed": false,
+  "remainingContractLimits": [
+    "Usage billing query and period/device DTO",
+    "Tracker successful launch response and URL",
+    "Geo fence group-name/ID detail bindings and device-location cluster DTO"
+  ]
+}

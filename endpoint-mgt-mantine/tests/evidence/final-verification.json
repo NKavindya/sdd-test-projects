@@ -1,0 +1,52 @@
+{
+  "runtime": "Node 22.14.0",
+  "checks": {
+    "install": "passed (offline, no audit/fund)",
+    "format": "passed",
+    "typecheck": "passed",
+    "lint": "passed",
+    "unitTests": {
+      "passed": 91
+    },
+    "browserSuites": {
+      "passed": 23
+    },
+    "build": "passed"
+  },
+  "live": {
+    "bootstrapAndSso": "passed",
+    "routeAndCreateChecks": 35,
+    "platformRoutes": 39,
+    "tagCrud": "passed",
+    "groupCrud": "passed",
+    "firmwareRows": 6,
+    "notificationHeading": "passed",
+    "roleRename": "failed: HTTP 500, GAP-36",
+    "remainingTemporaryRoles": 0,
+    "userCrud": "passed",
+    "externalStorePublisherLinks": "passed: both UEM HTML documents return 200 through Vite",
+    "allPermittedCreateDestinations": "passed: all eight add flows opened"
+  },
+  "limitations": "Contract-bound features and deployment prerequisites are listed in README. Boundary tests do not imply every mutation was verified live.",
+  "continuationDate": "2026-11-26",
+  "continuationChecks": {
+    "liveBootstrap": "passed after final proxy change",
+    "runtimeConfigJson": "passed",
+    "uiConfigJson": "passed",
+    "createMenuMatchesLiveScopes": "passed",
+    "routeAndCreateChecks": 35,
+    "platformRoutes": 39,
+    "userTagGroupCrud": "passed; test records cleaned up",
+    "roleRename": "failed: backend HTTP 500, GAP-36",
+    "browserSuites": 23,
+    "postProxyFoundationRegression": "passed",
+    "typecheck": "passed",
+    "lint": "passed",
+    "unitTests": 91,
+    "build": "passed",
+    "externalLinks": "passed",
+    "devUrl": "http://localhost:5180/endpoint-mgt/",
+    "install": "passed: npm install --offline --no-audit --no-fund",
+    "format": "passed"
+  }
+}

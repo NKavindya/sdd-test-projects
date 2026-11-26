@@ -1,0 +1,26 @@
+.shell-main {
+  background: #f0f2f5;
+  min-height: 100vh;
+}
+.mantine-AppShell-footer {
+  background: #f0f2f5;
+}
+.navigation-search input {
+  border: 0;
+  background: #f5f6f8;
+}
+@media (max-width: 1000px) {
+  .navigation-search {
+    max-width: 220px;
+  }
+}
+@media (max-width: 700px) {
+  .navigation-search {
+    max-width: 130px;
+  }
+  .mantine-AppShell-header .mantine-Group-root {
+    gap: 6px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}

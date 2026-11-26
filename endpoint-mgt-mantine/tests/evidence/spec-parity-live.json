@@ -1,0 +1,179 @@
+{
+  "errors": [],
+  "responses": [
+    {
+      "path": "/entgra-ui-request-handler/invoke/device-mgt/android/v1.0/configuration/policy-ui",
+      "status": 200,
+      "shape": [
+        "policies"
+      ]
+    },
+    {
+      "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-operations",
+      "status": 200,
+      "shape": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43"
+      ],
+      "rowShape": [
+        "id",
+        "operationCode",
+        "name",
+        "description",
+        "type"
+      ]
+    },
+    {
+      "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-operations",
+      "status": 200,
+      "shape": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "rowShape": [
+        "id",
+        "operationCode",
+        "name",
+        "description",
+        "type"
+      ]
+    },
+    {
+      "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-operations",
+      "status": 200,
+      "shape": [
+        "0",
+        "1"
+      ],
+      "rowShape": [
+        "id",
+        "operationCode",
+        "name",
+        "description",
+        "type"
+      ]
+    },
+    {
+      "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-operations",
+      "status": 200,
+      "shape": [
+        "0",
+        "1"
+      ],
+      "rowShape": [
+        "id",
+        "operationCode",
+        "name",
+        "description",
+        "type"
+      ]
+    },
+    {
+      "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/groups/device-types",
+      "status": 200,
+      "shape": [
+        "hasAndroid",
+        "hasIos",
+        "hasWindows"
+      ]
+    },
+    {
+      "path": "/endpoint-mgt/geo-fences",
+      "status": 200,
+      "shape": []
+    },
+    {
+      "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/geo-services/geo-fence",
+      "status": 200,
+      "shape": [
+        "recordsTotal",
+        "recordsFiltered",
+        "draw",
+        "data",
+        "totalCost",
+        "totalDeviceCount"
+      ],
+      "rowShape": [
+        "id",
+        "fenceName",
+        "description",
+        "latitude",
+        "longitude",
+        "radius",
+        "fenceShape",
+        "groupNames"
+      ]
+    },
+    {
+      "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/geo-services/geo-fence",
+      "status": 200,
+      "shape": [
+        "recordsTotal",
+        "recordsFiltered",
+        "draw",
+        "data",
+        "totalCost",
+        "totalDeviceCount"
+      ],
+      "rowShape": [
+        "id",
+        "fenceName",
+        "description",
+        "latitude",
+        "longitude",
+        "radius",
+        "fenceShape"
+      ]
+    }
+  ]
+}

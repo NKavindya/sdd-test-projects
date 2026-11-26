@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "requests": 170,
+  "flows": [
+    "persistent user selection across pages and exact invitation body",
+    "create user server-owned short username and canonical fields",
+    "edit user domain splitting and admin password reset",
+    "GAP-19 VPP and raw-array external device claims",
+    "scoped shared user device table",
+    "two-step role creation and parent/half checkbox payloads",
+    "permission removal retention across Cancel",
+    "role rename at original address",
+    "tag whitespace and friendly duplicate 400",
+    "tag edit and shared device membership assign/remove",
+    "tag empty transitions and refresh after failed delete",
+    "scope-specific fields/actions and 403 Result"
+  ],
+  "errors": []
+}

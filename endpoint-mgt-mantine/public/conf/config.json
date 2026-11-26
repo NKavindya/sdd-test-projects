@@ -1,0 +1,123 @@
+{
+  "defaultAppTitle": "Entgra",
+  "appName": "endpoint-mgt",
+  "publisherAppName": "app-publisher",
+  "theme": {
+    "primaryColor": "#4288BA"
+  },
+  "documents": {},
+  "serverVersion": "5.1.0",
+  "currentYear": "2026",
+  "serverConfig": {
+    "invoker": {
+      "uri": "/entgra-ui-request-handler/invoke",
+      "deviceMgt": "/device-mgt/v1.0",
+      "realtimeNotificationMgt": "/realtime-notification-mgt/v1.0",
+      "store": "/application-mgt-store/v1.0"
+    },
+    "hubspotUri": "/entgra-ui-request-handler/hubspot",
+    "loginUri": "/entgra-ui-request-handler/login",
+    "logoutUri": "/entgra-ui-request-handler/logout",
+    "ssoLoginUri": "/entgra-ui-request-handler/ssoLogin",
+    "ssoLogoutUri": "/entgra-ui-request-handler/ssoLogout",
+    "userUri": "/entgra-ui-request-handler/user",
+    "scopeUri": "/entgra-ui-request-handler/login-user/scopes",
+    "grafanaUri": "/entgra-ui-request-handler/grafana",
+    "platform": "endpoint-mgt",
+    "appUiConfigUri": "/api/device-mgt-config/v1.0/configurations/ui-config",
+    "birtReportHost": "http://<birt-host>:<birt-port>"
+  },
+  "analyticEnabledDomains": [],
+  "grafanaConfig": {
+    "applications": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "applicationUsage": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "deviceAssignment": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "deviceConnectivity": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "networkTypeOverTime": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "signalStrengthOverTime": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "simChange": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "connectivityTypeList": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "connectivityTypeMap": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "historicallyWeakSignalByProvider": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "signalStrengthDeviceList": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>",
+      "signalStrengthOverTimeByDevice": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "deviceFirmware": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "deviceHardware": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "deviceInventory": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "deviceLocation": {
+      "locationTracking": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "operations": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "policy": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    },
+    "security": {
+      "overview": "d-solo/<dashboard-uid>/<dashboard-slug>?orgId=<org-id>"
+    }
+  },
+  "hideUnAuthFunctionScope": "dm:hide:unauthorized:functions",
+  "deviceTypes": ["ANDROID", "iOS", "WINDOWS"],
+  "defaultPlatformIcons": {
+    "default": {
+      "color": "#535c68"
+    },
+    "android": {
+      "color": "#7db343"
+    },
+    "ios": {
+      "color": "#535c68"
+    },
+    "windows": {
+      "color": "#008cc4"
+    }
+  },
+  "operationStatus": {
+    "PENDING": "PENDING",
+    "ERROR": "ERROR",
+    "IN_PROGRESS": "IN_PROGRESS",
+    "NOTNOW": "NOTNOW",
+    "COMPLETED": "COMPLETED",
+    "REPEATED": "REPEATED",
+    "REQUIRED_CONFIRMATION": "REQUIRED_CONFIRMATION",
+    "CONFIRMED": "CONFIRMED"
+  },
+  "singleDevice": {
+    "ownership": ["COPE", "BYOD"]
+  },
+  "correctiveFeatureCodes": [],
+  "timeFormat": "timeago",
+  "refreshSingleDeviceView": true,
+  "singleDeviceViewRefreshInterval": 65000,
+  "isEnableMDMReportView": false,
+  "androidEnterpriseServer": "https://<android-enterprise-gateway>",
+  "token": "",
+  "excludedBillingTenants": [],
+  "geoMap": {
+    "url": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "\u00a9 OpenStreetMap contributors",
+    "defaultZoomLevel": 16,
+    "timeout": 30,
+    "geofences": {
+      "defaultZoomLevel": 15,
+      "defaultCenter": [0, 0]
+    },
+    "deviceLocation": {
+      "defaultZoomLevel": 8,
+      "defaultCenter": [0, 0]
+    }
+  }
+}

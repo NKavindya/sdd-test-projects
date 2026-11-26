@@ -1,0 +1,6795 @@
+{
+  "checks": [
+    {
+      "route": "/reports",
+      "headings": [
+        "Home"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/metadata/test.com_birt_report_permission",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object"
+        }
+      ]
+    },
+    {
+      "route": "/reports/unknown-category",
+      "headings": [
+        "Unknown-Category"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/metadata/test.com_birt_report_permission",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object"
+        }
+      ]
+    },
+    {
+      "route": "/reports/dynamic/missing-report",
+      "headings": [
+        "No Report Configuration"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "/billing",
+      "headings": [
+        "Usage"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/metadata/test.com_PER_DEVICE_COST",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object"
+        }
+      ]
+    },
+    {
+      "route": "/billing/2026",
+      "headings": [
+        "Device Usage For "
+      ],
+      "dialogCount": 0,
+      "tableRows": 1,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/metadata/test.com_PER_DEVICE_COST",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object"
+        }
+      ]
+    },
+    {
+      "route": "/devices",
+      "headings": [
+        "Devices"
+      ],
+      "dialogCount": 0,
+      "tableRows": 7,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/users",
+      "headings": [
+        "Users"
+      ],
+      "dialogCount": 0,
+      "tableRows": 1,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/users/search",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "users",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/users/roles",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "roles",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/roles",
+      "headings": [
+        "Roles"
+      ],
+      "dialogCount": 0,
+      "tableRows": 2,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/roles",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "roles",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/tags",
+      "headings": [
+        "Tags"
+      ],
+      "dialogCount": 0,
+      "tableRows": 2,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/tags",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "/groups",
+      "headings": [
+        "Device Groups"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/groups/id/7/devices/count",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "number"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/groups/id/3/devices/count",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "number"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/groups/id/5/devices/count",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "number"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/groups/id/4/devices/count",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "number"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/groups/id/6/devices/count",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "number"
+        }
+      ]
+    },
+    {
+      "route": "/configurations/certificates",
+      "headings": [
+        "Certificates"
+      ],
+      "dialogCount": 0,
+      "tableRows": 3,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/metadata/CERTIFICATE_DELETE",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/certificate-mgt/v1.0/admin/certificates",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "certificates",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/policies",
+      "headings": [
+        "Policies"
+      ],
+      "dialogCount": 0,
+      "tableRows": 1,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/policies/list",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "policies",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/devices/enroll",
+      "headings": [],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "/devices/dep-devices",
+      "headings": [
+        "ABM Devices"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/ios/v1.0/dep/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/devices/dep-profiles",
+      "headings": [
+        "ABM Profiles"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/ios/v1.0/dep/profiles",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "profiles",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/geo-fences",
+      "headings": [
+        "Geo Fences"
+      ],
+      "dialogCount": 0,
+      "tableRows": 5,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/geo-services/geo-fence",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "recordsTotal",
+            "recordsFiltered",
+            "draw",
+            "data",
+            "totalCost",
+            "totalDeviceCount"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/device-locations",
+      "headings": [
+        "Device Locations"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/geo-services/stats/geo-view",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "/notifications",
+      "headings": [
+        "Notifications"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/realtime-notification-mgt/v1.0/notifications/user-notifications",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "notifications",
+            "totalCount"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/configurations/platform-configuration/general-config/general",
+      "headings": [],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "/configurations/platform-configuration/android/android-general-configurations",
+      "headings": [
+        "Platform Configuration",
+        "Android Communication Protocol"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/android/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "type",
+            "configuration"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/configurations/platform-configuration/ios/mdm-profile",
+      "headings": [
+        "Platform Configuration",
+        "MDM Profile"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/ios/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/configurations/platform-configuration/windows/general-config",
+      "headings": [],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "/devices/ios/<device-id>/info",
+      "headings": [
+        "admin's iPad Pro 13",
+        "Inactive"
+      ],
+      "dialogCount": 0,
+      "tableRows": 2,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "id",
+            "name",
+            "type",
+            "description",
+            "deviceIdentifier",
+            "lastUpdatedTimeStamp",
+            "enrolmentInfo",
+            "properties",
+            "deviceInfo",
+            "applications",
+            "cost",
+            "daysUsed",
+            "deviceStatusInfo"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-operations",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002/info",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceModel",
+            "vendor",
+            "osVersion",
+            "batteryLevel",
+            "internalTotalMemory",
+            "internalAvailableMemory",
+            "externalTotalMemory",
+            "externalAvailableMemory",
+            "connectionType",
+            "cpuUsage",
+            "totalRAMMemory",
+            "availableRAMMemory",
+            "pluggedIn",
+            "updatedTime",
+            "location",
+            "deviceDetailsMap"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002/location",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceId",
+            "latitude",
+            "longitude",
+            "city",
+            "country",
+            "updatedTime",
+            "altitude",
+            "speed",
+            "bearing",
+            "distance"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-operations",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "/devices/ios/<device-id>/log",
+      "headings": [
+        "admin's iPad Pro 13"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "id",
+            "name",
+            "type",
+            "description",
+            "deviceIdentifier",
+            "lastUpdatedTimeStamp",
+            "enrolmentInfo",
+            "properties",
+            "deviceInfo",
+            "applications",
+            "cost",
+            "daysUsed",
+            "deviceStatusInfo"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-operations",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "/devices/ios/<device-id>/policy-compliance",
+      "headings": [
+        "admin's iPad Pro 13"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002",
+          "status": 200
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "id",
+            "name",
+            "type",
+            "description",
+            "deviceIdentifier",
+            "lastUpdatedTimeStamp",
+            "enrolmentInfo",
+            "properties",
+            "deviceInfo",
+            "applications",
+            "cost",
+            "daysUsed",
+            "deviceStatusInfo"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002/compliance-data",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceID"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002/effective-policy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object"
+        }
+      ]
+    },
+    {
+      "route": "/devices/ios/<device-id>/apps",
+      "headings": [
+        "admin's iPad Pro 13"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "id",
+            "name",
+            "type",
+            "description",
+            "deviceIdentifier",
+            "lastUpdatedTimeStamp",
+            "enrolmentInfo",
+            "properties",
+            "deviceInfo",
+            "applications",
+            "cost",
+            "daysUsed",
+            "deviceStatusInfo"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/devices/ios/<device-id>/accounts",
+      "headings": [
+        "admin's iPad Pro 13",
+        "We are sorry, You do not have access to this page or resources for some reason."
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/endpoint-mgt/public/conf/config.json",
+          "status": 200,
+          "shape": [
+            "defaultAppTitle",
+            "appName",
+            "publisherAppName",
+            "theme",
+            "documents",
+            "serverVersion",
+            "currentYear",
+            "serverConfig",
+            "analyticEnabledDomains",
+            "grafanaConfig",
+            "hideUnAuthFunctionScope",
+            "deviceTypes",
+            "defaultPlatformIcons",
+            "operationStatus",
+            "singleDevice",
+            "correctiveFeatureCodes",
+            "timeFormat",
+            "refreshSingleDeviceView",
+            "singleDeviceViewRefreshInterval",
+            "isEnableMDMReportView",
+            "androidEnterpriseServer",
+            "token",
+            "excludedBillingTenants",
+            "geoMap"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/api/device-mgt-config/v1.0/configurations/ui-config",
+          "status": 200,
+          "shape": [
+            "appRegistration",
+            "scopes",
+            "isSsoEnable",
+            "sessionTimeOut",
+            "loginCacheCapacity",
+            "billing",
+            "hubspotChat",
+            "gatewayUrl",
+            "tenantContextEnabledApps",
+            "deviceInfoConfigurations",
+            "deviceStatusConfigurations",
+            "notificationTaskFeatures"
+          ],
+          "dataType": "undefined"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/user",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "string"
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/login-user/scopes",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userScopes"
+          ]
+        },
+        {
+          "path": "/api/device-mgt/v1.0/whitelabel/test.com/logo",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/whitelabel",
+          "status": 201,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "faviconImage",
+            "logoImage",
+            "logoIconImage",
+            "footerText",
+            "appTitle",
+            "docUrl"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/ConnectSSE",
+          "status": 200
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/ios/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/windows/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/device-types/android/features",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/ios/DUMMY-X6-IOS-002",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "id",
+            "name",
+            "type",
+            "description",
+            "deviceIdentifier",
+            "lastUpdatedTimeStamp",
+            "enrolmentInfo",
+            "properties",
+            "deviceInfo",
+            "applications",
+            "cost",
+            "daysUsed",
+            "deviceStatusInfo"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "Create > User",
+      "headings": [
+        "Users"
+      ],
+      "dialogCount": 1,
+      "tableRows": 1,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/users/user-stores",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userStores",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/roles",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "roles",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/users/search",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "users",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/users/roles",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "roles",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "Create > Role",
+      "headings": [
+        "Roles"
+      ],
+      "dialogCount": 1,
+      "tableRows": 2,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/users/user-stores",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "userStores",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/roles",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "roles",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/users/list",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "users",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "Create > Tag",
+      "headings": [
+        "Tags"
+      ],
+      "dialogCount": 1,
+      "tableRows": 2,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/tags",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "array"
+        }
+      ]
+    },
+    {
+      "route": "Create > Group",
+      "headings": [
+        "Add Group"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/roles",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "roles",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "Create > Policy",
+      "headings": [
+        "Add New Policy"
+      ],
+      "dialogCount": 0,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "Create > Geo Fence",
+      "headings": [
+        "Geo Fences"
+      ],
+      "dialogCount": 1,
+      "tableRows": 5,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/geo-services/geo-fence",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "recordsTotal",
+            "recordsFiltered",
+            "draw",
+            "data",
+            "totalCost",
+            "totalDeviceCount"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "Create > Certificate",
+      "headings": [
+        "Certificates"
+      ],
+      "dialogCount": 1,
+      "tableRows": 3,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/certificate-mgt/v1.0/admin/certificates",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "certificates",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/metadata/CERTIFICATE_DELETE",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object"
+        }
+      ]
+    },
+    {
+      "route": "Create > ABM Profile",
+      "headings": [
+        "ABM Profiles"
+      ],
+      "dialogCount": 1,
+      "tableRows": 0,
+      "requests": [
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "devices",
+            "totalCost",
+            "deviceCount",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/devices/filters",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceTypes",
+            "ownerships",
+            "statuses"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/admin/groups/hierarchy",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "deviceGroups",
+            "count"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/v1.0/configuration",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "configuration"
+          ]
+        },
+        {
+          "path": "/entgra-ui-request-handler/invoke/device-mgt/ios/v1.0/dep/profiles",
+          "status": 200,
+          "shape": [
+            "data"
+          ],
+          "dataType": "object",
+          "dataShape": [
+            "profiles",
+            "count"
+          ]
+        }
+      ]
+    }
+  ],
+  "runtimeErrors": []
+}

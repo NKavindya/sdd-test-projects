@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "login validation",
+    "invalid credentials",
+    "login return URL",
+    "scope menu filtering",
+    "Create filtering",
+    "analytics allow-list",
+    "Tracker visibility and failed-token notification without a window",
+    "Poppins font",
+    "language switching",
+    "password validation",
+    "collapse",
+    "unknown route shell"
+  ],
+  "pageErrors": []
+}

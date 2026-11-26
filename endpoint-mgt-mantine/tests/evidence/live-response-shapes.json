@@ -1,0 +1,63 @@
+[
+  {
+    "path": "/device-mgt/v1.0/admin/groups/hierarchy?offset=0&limit=100&depth=3",
+    "status": 200,
+    "shape": {
+      "data": {
+        "deviceGroups": {
+          "arrayLength": 6,
+          "element": {
+            "id": "number",
+            "description": "string",
+            "name": "string",
+            "owner": "string",
+            "status": "string",
+            "parentGroupId": "number",
+            "parentPath": "string"
+          }
+        },
+        "count": "number"
+      }
+    }
+  },
+  {
+    "path": "/device-mgt/v1.0/geo-services/geo-fence",
+    "status": 200,
+    "shape": {
+      "data": {
+        "recordsTotal": "number",
+        "recordsFiltered": "number",
+        "draw": "number",
+        "data": {
+          "arrayLength": 5,
+          "element": {
+            "id": "number",
+            "fenceName": "string",
+            "description": "string",
+            "latitude": "number",
+            "longitude": "number",
+            "radius": "number",
+            "fenceShape": "string"
+          }
+        },
+        "totalCost": "number",
+        "totalDeviceCount": "number"
+      }
+    }
+  },
+  {
+    "path": "/device-mgt/v1.0/device-firmware-models/device-types/ANDROID",
+    "status": 200,
+    "shape": {
+      "data": {
+        "arrayLength": 6,
+        "element": {
+          "firmwareId": "number",
+          "firmwareModelName": "string",
+          "description": "string",
+          "deviceTypeId": "number"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "temporaryGroup": {
+    "id": 19,
+    "name": "codex-bulk-smoke-1795722433267"
+  },
+  "oneDeviceAssign": {
+    "status": 200,
+    "body": {
+      "deviceIdentifier": {
+        "id": "DUMMY-X6-AND-003",
+        "type": "android"
+      },
+      "deviceGroupIds": [
+        19
+      ]
+    }
+  },
+  "twoDeviceAssign": {
+    "status": 200,
+    "body": [
+      {
+        "id": "DUMMY-X6-AND-003",
+        "type": "android"
+      },
+      {
+        "id": "DUMMY-X6-AND-002",
+        "type": "android"
+      }
+    ]
+  },
+  "androidRing": {
+    "status": 201,
+    "body": {
+      "operation": {},
+      "otherIdentifiers": [
+        "DUMMY-X6-AND-003"
+      ]
+    }
+  },
+  "policyScroll": {
+    "panelCount": 28,
+    "allPanelsSelectedInBothModes": true,
+    "fullscreen": {
+      "height": 812,
+      "scrollHeight": 952,
+      "scrollTop": 140
+    }
+  },
+  "membershipsRestored": 200,
+  "temporaryGroupDeleted": 200,
+  "errors": []
+}

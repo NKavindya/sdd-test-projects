@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  background: #f0f2f5;
+  font-size: 14px;
+}
+a {
+  text-decoration: none;
+}
+.mantine-Button-root {
+  font-weight: 400;
+}
+.mantine-NavLink-root {
+  font-size: 14px;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #4288ba;
+  outline-offset: 3px;
+}
+
+@media (min-width: 576px) {
+  .directory-form .mantine-InputWrapper-root {
+    display: grid;
+    grid-template-columns: minmax(120px, 1fr) minmax(0, 1.75fr);
+    column-gap: 16px;
+  }
+  .directory-form .mantine-InputWrapper-label {
+    grid-column: 1;
+    grid-row: 1;
+    padding-top: 8px;
+    text-align: right;
+  }
+  .directory-form .mantine-Input-wrapper,
+  .directory-form .mantine-InputWrapper-description,
+  .directory-form .mantine-InputWrapper-error {
+    grid-column: 2;
+  }
+}
+
+@media (min-width: 576px) {
+  .directory-form .mantine-Input-wrapper {
+    grid-row: 1;
+  }
+  .directory-form .mantine-InputWrapper-description {
+    grid-row: 2;
+  }
+  .directory-form .mantine-InputWrapper-error {
+    grid-row: 3;
+  }
+}
+
+@media (min-width: 768px) {
+  .theme-image {
+    display: grid;
+    grid-template-columns: minmax(120px, 1fr) minmax(0, 1.75fr);
+    column-gap: 16px;
+  }
+  .theme-image > :first-child {
+    grid-column: 1;
+    grid-row: 1;
+    text-align: right;
+  }
+  .theme-image > :not(:first-child) {
+    grid-column: 2;
+  }
+}
+[contenteditable][data-placeholder]:empty::before {
+  content: attr(data-placeholder);
+  color: var(--mantine-color-dimmed);
+  pointer-events: none;
+}

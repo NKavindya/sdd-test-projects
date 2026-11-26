@@ -1,0 +1,18 @@
+{
+  "searchChecks": [
+    "/devices",
+    "/policies",
+    "/users",
+    "/roles",
+    "/tags",
+    "/groups",
+    "/configurations/certificates",
+    "/configurations/platform-configuration/general-config/notifications-config"
+  ],
+  "platforms": [
+    "Android",
+    "iOS",
+    "Windows"
+  ],
+  "errors": []
+}

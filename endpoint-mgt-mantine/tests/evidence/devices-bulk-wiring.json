@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checked": [
+    "typed permanent delete / identifier array",
+    "metadata-driven device Ring / explicit target",
+    "tag mapping",
+    "one-device assign DTO / all ticked groups",
+    "two-device add array / first ticked group only",
+    "owner query / identifier array / no transfer DTO",
+    "owner 400 and 500 preserve selection and allow retry",
+    "owner success toast / clear selection / reload owner column"
+  ],
+  "errors": []
+}
